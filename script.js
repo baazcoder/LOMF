@@ -94,7 +94,7 @@ Chlo chlo bhot hogya ep 1 ede khtm`
    s2e2: {
         img: "assets/s2e2.jpg", // Thumbnail for the row
         video: "assets/firstVC.mp4", // The video to play
-        title: "Season 2, Ep 2: Our Best Moments",
+        title: "Season 2, Ep 2: First Voice note 🎥",
         text: `
 😭😭👆🏻👆🏻👆🏻 A vn sunya ee kina ghaint a n meri crush ne bhejya hi 😛😋. Mai pncho gll krn dya raat mm pta ni sayad 10-11 vje hone ek vn aya mai play kita n it was a cute lil kid 😭 mai kya haw kida bcha fddlya e ni ? Maame di kudi ko kron dyi kyuki vajj teri t lgn ni dyi oh t patti jyi a 😠. Fir tu ahh wala vn bhejya hi "Gurua mai e a hor kinne hona yaar, adhi raati kon meko baitha jehda tnu vn bheju ga " 🥺🥺💖👆🏻👉🏻👈🏻🥺 kini pyaari a nnn 💦😭. 
 
@@ -106,7 +106,7 @@ Hun mnu ena k jada mazza ann lgg gya mmmm can't explain chatting wid her became 
    s2e3: {
         img: "assets/s2e3.jpg", // Thumbnail for the row
         video: "assets/s2e3.mp4", // The video to play
-        title: "Season 2, Ep 3: Our Best Moments",
+        title: "Season 2, Ep 3: Asees da Akhada",
         text: `
 Cheta tu ekdum a gana bhejta hi raat 8 k vje hone a 😭😭 meri bund paad gyi mai kya enu ki hogya pr mnu vdia lga hi 😭
 
@@ -120,7 +120,7 @@ Chlo sees next episode time di shortage krk ena k hi likhya jaan dya didi vi ayi
    s2e4: {
         img: "assets/s2e4.jpg", // Thumbnail for the row
         video: "assets/s2e4.mp4", // The video to play
-        title: "Season 2, Ep 4: Our Best Moments",
+        title: "Season 2, Ep 4: Asees first hoyiaanhh",
         text: `
 Whassup mm e5 ki likhaa mm yuss tera bimar honaa 🥀👄
 
@@ -137,7 +137,7 @@ Yrr eh ep 5 ni 4 hona chyida hna oh t bach hona chyida haww chl change kruu 😭
    s2e5: {
         img: "assets/s2e5.jpg", // Thumbnail for the row
         video: "assets/s2e5.mp4", // The video to play
-        title: "Season 2, Ep 5: Our Best Moments",
+        title: "Season 2, Ep 5: Best she can say cute",
         text: `
 Hun saadi roz gll hon lgg gyi t eh cheez nu bhota time vi ni lgya 1 month de andr andr apa eh phase t ponch gye 😭😭.
 
