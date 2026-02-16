@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Asees ❤️</title>
+    <link rel="stylesheet" href="birthday.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div class="age-loading-container">
+        <p id="loading-status">Upgrading Asees to Version 19.0...</p>
+        <div class="progress-bar">
+            <div class="progress-fill" id="fill"></div>
+        </div>
+    </div>
+
+    <div id="cake-cutting-zone">
+        <div class="cake-container" id="cakeContainer">
+            <img src="assets/cake.png" id="cakeImage"
+                onerror="this.style.border='2px dashed red'; this.alt='Cake Image Missing! Check assets folder';">
+            <div id="knife">🔪</div>
+        </div>
+        <p id="instruction-text">Hover the cake & click to cut! 🎂</p>
+    </div>
+
+    <div id="main-birthday-content" class="hidden">
+        <div class="container">
+            <h1 class="main-title">Happy 19th Birthday, Asees!</h1>
+            <div class="photo-frame">
+                <div class="photo-gallery">
+                    <img src="assets/bday1.jpg" alt="Asees 1">
+                    <img src="assets/bday2.jpg" alt="Asees 2">
+                    <img src="assets/bday3.jpg" alt="Asees 3">
+                    <img src="assets/bday4.jpg" alt="Asees 4">
+                    <img src="assets/bday5.jpg" alt="Asees 5">
+                    <img src="assets/bday6.jpg" alt="Asees 6">
+                    <img src="assets/bday7.jpg" alt="Asees 7">
+                    <img src="assets/bday8.jpg" alt="Asees 8">
+                    <img src="assets/bday9.jpg" alt="Asees 9">
+                    <img src="assets/bday8.jpg" alt="Asees 8">
+                </div>
+            </div>
+            <div id="letter-box">
+                <p id="typewriter-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <audio id="birthdaySong" src="assets/song2.mp3" loop></audio>
+    <script src="birthday.js"></script>
+</body>
+
+</html>

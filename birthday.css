@@ -1,0 +1,163 @@
+/* 1. General Page Setup */
+body {
+  margin: 0;
+  background: radial-gradient(circle, #2c0303 0%, #000000 100%);
+  color: white;
+  font-family: "Georgia", serif;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* 2. Loading & Cake Zone */
+#cake-cutting-zone {
+  position: relative;
+  width: 100vw;
+  height: 80vh;
+  overflow: hidden;
+  text-align: center;
+}
+
+.progress-bar {
+  width: 300px; /* Fixed width looks better than 100% */
+  height: 12px;
+  background-color: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px auto;
+  border: 1px solid #ff4d4d;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background-color: #ff69b4; /* Asees' birthday pink */
+  transition: width 0.1s linear;
+}
+
+/* 3. The Cake & Knife */
+.cake-container {
+  position: relative;
+  display: inline-block;
+  z-index: 10;
+  cursor: none; 
+}
+
+#cakeImage {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  clip-path: circle(45% at 50% 50%);
+  z-index: 10;
+  position: relative;
+  transition: 0.8s ease;
+}
+
+.cake-cut {
+  transform: scale(0);
+  opacity: 0;
+}
+
+#knife {
+  position: absolute;
+  font-size: 50px;
+  pointer-events: none;
+  z-index: 100;
+  display: none;
+  transform: rotate(-45deg);
+}
+
+/* 4. Cutouts & Cute Images */
+.birthday-cutout, .random-cute-img {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  width: 100px;
+  mix-blend-mode: multiply; /* Removes white background from JPEGs */
+  filter: contrast(1.2) brightness(1.1);
+  animation: floating 3s ease-in-out infinite alternate;
+}
+
+@keyframes floating {
+  from { transform: translateY(0px) rotate(-5deg); }
+  to { transform: translateY(-15px) rotate(5deg); }
+}
+
+/* 5. The Letter Section (Auto-Reveal Style) */
+#main-birthday-content {
+  animation: fadeInLetter 1.5s ease-in forwards;
+}
+
+#letter-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 15px;
+  margin: 40px auto;
+  max-width: 600px;
+  text-align: left;
+  border: 1px solid #ff4d4d;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  box-shadow: 0 0 20px rgba(255, 77, 77, 0.2);
+}
+
+@keyframes fadeInLetter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 6. Photo Gallery */
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.photo-gallery img {
+  width: 250px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.photo-gallery img:hover {
+  transform: scale(1.05);
+}
+/* Mobile Specific Adjustments */
+@media (max-width: 600px) {
+  #cakeImage {
+    width: 220px; /* Smaller cake for mobile screens */
+    height: 220px;
+  }
+
+  .progress-bar {
+    width: 80%; /* Takes up more of the screen width on mobile */
+  }
+
+  .birthday-cutout, .random-cute-img {
+    width: 70px; /* Smaller stickers so they don't block the view */
+  }
+
+  #letter-box {
+    width: 90%; /* Give the letter more room on small screens */
+    padding: 20px;
+    font-size: 1rem;
+  }
+
+  .photo-gallery img {
+    width: 100%; /* Photos stack vertically on mobile */
+    max-width: 300px;
+  }
+  
+  #knife {
+    font-size: 35px; /* Smaller knife for smaller fingers */
+  }
+}
